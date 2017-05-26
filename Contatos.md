@@ -5,7 +5,6 @@ Youtube: [https://www.youtube.com/watch?v=YklsTzQuse8](https://www.youtube.com/w
 Vimeo: [https://vimeo.com/219127631](https://vimeo.com/219127631)<br/>
 Tumblr: [https://www.tumblr.com/blog/camilayahsmin](https://www.tumblr.com/blog/camilayahsmin)<br/>
 Flickr: [https://www.flickr.com/photos/151099295@N06/34868383936/in/dateposted-public/](https://www.flickr.com/photos/151099295@N06/34868383936/in/dateposted-public/)<br/>
-Github: [LINK](LINK)<br/>
-Instagram: [LINK](LINK)<br/>
-About.me: [LINK](LINK)<br/>
-Twitter: [LINK](LINK)
+Instagram: [https://www.instagram.com/camilayahsmin9215/](https://www.instagram.com/camilayahsmin9215/)<br/>
+About.me: [https://about.me/camilayahsmin](https://about.me/camilayahsmin)<br/>
+Twitter: [https://twitter.com/YahsminCamila](https://twitter.com/YahsminCamila)
